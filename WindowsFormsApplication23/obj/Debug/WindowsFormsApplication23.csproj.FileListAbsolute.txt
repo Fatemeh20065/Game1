@@ -1,0 +1,30 @@
+c:\users\user\documents\visual studio 2012\Projects\WindowsFormsApplication23\WindowsFormsApplication23\bin\Debug\WindowsFormsApplication23.exe.config
+c:\users\user\documents\visual studio 2012\Projects\WindowsFormsApplication23\WindowsFormsApplication23\bin\Debug\WindowsFormsApplication23.exe
+c:\users\user\documents\visual studio 2012\Projects\WindowsFormsApplication23\WindowsFormsApplication23\bin\Debug\WindowsFormsApplication23.pdb
+c:\users\user\documents\visual studio 2012\Projects\WindowsFormsApplication23\WindowsFormsApplication23\obj\Debug\WindowsFormsApplication23.csprojResolveAssemblyReference.cache
+c:\users\user\documents\visual studio 2012\Projects\WindowsFormsApplication23\WindowsFormsApplication23\obj\Debug\WindowsFormsApplication23.Form1.resources
+c:\users\user\documents\visual studio 2012\Projects\WindowsFormsApplication23\WindowsFormsApplication23\obj\Debug\WindowsFormsApplication23.Properties.Resources.resources
+c:\users\user\documents\visual studio 2012\Projects\WindowsFormsApplication23\WindowsFormsApplication23\obj\Debug\WindowsFormsApplication23.csproj.GenerateResource.Cache
+c:\users\user\documents\visual studio 2012\Projects\WindowsFormsApplication23\WindowsFormsApplication23\obj\Debug\WindowsFormsApplication23.exe
+c:\users\user\documents\visual studio 2012\Projects\WindowsFormsApplication23\WindowsFormsApplication23\obj\Debug\WindowsFormsApplication23.pdb
+C:\Users\User\Documents\Visual Studio 2012\Projects\game1\WindowsFormsApplication23\bin\Debug\WindowsFormsApplication23.exe.config
+C:\Users\User\Documents\Visual Studio 2012\Projects\game1\WindowsFormsApplication23\obj\Debug\WindowsFormsApplication23.exe
+C:\Users\User\Documents\Visual Studio 2012\Projects\game1\WindowsFormsApplication23\obj\Debug\WindowsFormsApplication23.pdb
+C:\Users\User\Documents\Visual Studio 2012\Projects\game1\WindowsFormsApplication23\bin\Debug\WindowsFormsApplication23.exe
+C:\Users\User\Documents\Visual Studio 2012\Projects\game1\WindowsFormsApplication23\bin\Debug\WindowsFormsApplication23.pdb
+C:\Users\User\Documents\Visual Studio 2012\Projects\game1\WindowsFormsApplication23\obj\Debug\WindowsFormsApplication23.csprojResolveAssemblyReference.cache
+C:\Users\User\Documents\Visual Studio 2012\Projects\game1\WindowsFormsApplication23\obj\Debug\WindowsFormsApplication23.Form1.resources
+C:\Users\User\Documents\Visual Studio 2012\Projects\game1\WindowsFormsApplication23\obj\Debug\WindowsFormsApplication23.Properties.Resources.resources
+C:\Users\User\Documents\Visual Studio 2012\Projects\game1\WindowsFormsApplication23\obj\Debug\WindowsFormsApplication23.csproj.GenerateResource.Cache
+D:\New folder\game1\WindowsFormsApplication23\bin\Debug\WindowsFormsApplication23.exe.config
+D:\New folder\game1\WindowsFormsApplication23\obj\Debug\WindowsFormsApplication23.exe
+D:\New folder\game1\WindowsFormsApplication23\obj\Debug\WindowsFormsApplication23.pdb
+D:\New folder\game1\WindowsFormsApplication23\bin\Debug\WindowsFormsApplication23.exe
+D:\New folder\game1\WindowsFormsApplication23\bin\Debug\WindowsFormsApplication23.pdb
+D:\New folder\game1\WindowsFormsApplication23\obj\Debug\WindowsFormsApplication23.csprojResolveAssemblyReference.cache
+D:\New folder\game1\WindowsFormsApplication23\obj\Debug\WindowsFormsApplication23.Form1.resources
+D:\New folder\game1\WindowsFormsApplication23\obj\Debug\WindowsFormsApplication23.Properties.Resources.resources
+D:\New folder\game1\WindowsFormsApplication23\obj\Debug\WindowsFormsApplication23.csproj.GenerateResource.Cache
+D:\project in c#\game1\WindowsFormsApplication23\bin\Debug\WindowsFormsApplication23.exe.config
+D:\project in c#\game1\WindowsFormsApplication23\obj\Debug\WindowsFormsApplication23.exe
+D:\project in c#\game1\WindowsFormsApplication23\obj\Debug\WindowsFormsApplication23.pdb
